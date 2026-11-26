@@ -1,0 +1,65 @@
+<!doctype html>
+<html lang="it">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Velo Runners</title>
+  <meta name="claude:viewport-fit-sides" content="cover">
+  <meta name="description" content="Velo Runners, gruppo di corsa in montagna a Velo Veronese, in Lessinia.">
+  <meta name="theme-color" content="#000000">
+  <link rel="icon" type="image/png" href="img/favicon.png">
+  <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700&family=Barlow:wght@400;500;600&family=Michroma&display=swap">
+  <link rel="stylesheet" href="css/style.css">
+  <style>
+    .pres .wrap { display: grid; grid-template-columns: 1.1fr 1fr; gap: clamp(32px, 6vw, 80px); align-items: center; padding-block: clamp(48px, 8vw, 110px) clamp(140px, 18vw, 230px); }
+    .pres .wrap > * { min-width: 0; }
+    .pres .testo { display: grid; gap: 24px; justify-items: start; }
+    .pres .badge { width: min(100%, 420px); justify-self: center; }
+    .luogo { font-family: var(--font-dati); font-weight: 600; font-size: 1.25rem; text-transform: uppercase; letter-spacing: 0.12em; margin: 0; }
+    @media (max-width: 800px) {
+      .pres .wrap { grid-template-columns: 1fr; }
+      .pres .badge { order: -1; width: min(70%, 300px); }
+    }
+    .site-footer .wrap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px 24px; padding-block: 24px; color: var(--nebbia); }
+  </style>
+</head>
+<body>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="logo" href="index.html" aria-label="Velo Runners">
+        <img src="img/logo-orizzontale.png" alt="Velo Runners" width="640" height="317">
+      </a>
+      <a class="btn" href="https://www.instagram.com/velo_runners/" target="_blank" rel="noopener">Instagram</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero pres">
+      <div class="wrap">
+        <div class="testo">
+          <span class="eyebrow">Corsa in montagna</span>
+          <h1>Velo<br>Runners</h1>
+          <p class="luogo">Velo Veronese · Lessinia</p>
+          <p class="lead">Seguici su Instagram per foto e novità del gruppo.</p>
+          <a class="btn" href="https://www.instagram.com/velo_runners/" target="_blank" rel="noopener">@velo_runners</a>
+        </div>
+        <img class="badge" src="img/logo-badge.png" alt="Logo Velo Runners" width="400" height="400">
+      </div>
+      <svg class="profilo" viewBox="0 0 1440 220" preserveAspectRatio="none" aria-hidden="true">
+        <polygon points="0,220 0,140 120,132 220,150 330,118 420,96 520,62 600,40 680,28 760,44 820,30 900,74 980,92 1060,118 1160,130 1260,150 1360,146 1440,160 1440,220" fill="#0d0e0a"/>
+        <polyline points="0,140 120,132 220,150 330,118 420,96 520,62 600,40 680,28 760,44 820,30 900,74 980,92 1060,118 1160,130 1260,150 1360,146 1440,160" fill="none" stroke="#E7F901" stroke-width="3" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>
+      </svg>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <span>© 2026 Velo Runners · Velo Veronese (VR)</span>
+      <a href="https://www.instagram.com/velo_runners/" target="_blank" rel="noopener">Instagram @velo_runners</a>
+    </div>
+  </footer>
+</body>
+</html>
